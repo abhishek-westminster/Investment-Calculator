@@ -52,3 +52,4 @@ next-env.d.ts
 # Vercel
 .vercel
 node_modules
+app/util/investment 2.jsx
